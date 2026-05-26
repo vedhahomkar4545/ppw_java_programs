@@ -1,0 +1,15 @@
+import java.util.Scanner;
+public class Q2 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("enter no till you want to reverse the no");
+        int n = sc.nextInt();
+        while (n >=1) {
+            System.out.println(n);
+            n--;
+           
+        }
+        
+    }
+    
+}
